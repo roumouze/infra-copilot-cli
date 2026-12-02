@@ -1,0 +1,10 @@
+*Dec  2 10:12:01.112: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+*Dec  2 10:12:02.115: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+*Dec  2 10:12:05.320: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to up
+*Dec  2 10:12:06.322: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+*Dec  2 10:12:09.401: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+*Dec  2 10:12:10.405: %OSPF-5-ADJCHG: Process 1, Nbr 10.0.0.2 on FastEthernet0/1 from FULL to DOWN, Neighbor Down: Interface down or detached
+*Dec  2 10:14:22.889: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 192.168.1.99] [localport: 22] at 10:14:22 UTC
+*Dec  2 10:14:24.102: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: root] [Source: 192.168.1.99] [localport: 22] at 10:14:24 UTC
+*Dec  2 10:14:25.510: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: cisco] [Source: 192.168.1.99] [localport: 22] at 10:14:25 UTC
+*Dec  2 10:14:27.004: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [localport: 22] at 10:14:27 UTC
